@@ -1,0 +1,87 @@
+# Domyślne kategorie. Po pierwszym uruchomieniu plik jest zarządzany przez plugin
+# (/dropadmin). Maksymalnie 7 kategorii (tyle miejsca jest w dolnym rzędzie GUI).
+# type: BLOCK (triggers = materiały), MOB (triggers = typy mobów),
+#       BOSS (TOP 1 w obrażeniach dostaje 1 losową nagrodę), PLAYER (zabicie gracza),
+#       DISPLAY (tylko wyświetlanie, bez mechaniki)
+categories:
+  wither:
+    title: "Drop z withera"
+    name: "<light_purple>Drop z withera"
+    icon: NETHER_STAR
+    type: BOSS
+    triggers: [WITHER]
+    lore:
+      - "<gray>» Znajdziesz tutaj wszystkie <white>dropy<gray>, które"
+      - "<gray>» możesz zdobyć!"
+      - ""
+      - "<yellow>System nagradzania <gray>działa następująco:"
+      - "<yellow>TOP 1 <gray>otrzymuje <white>1 losową <gray>nagrodę"
+      - ""
+      - "<green>» Kliknij, aby wyświetlić!"
+  smok:
+    title: "Drop ze smoka kresu"
+    name: "<dark_purple>Drop ze smoka kresu"
+    icon: DRAGON_HEAD
+    type: BOSS
+    triggers: [ENDER_DRAGON]
+    lore:
+      - "<gray>» Znajdziesz tutaj wszystkie <white>dropy<gray>, które"
+      - "<gray>» możesz zdobyć!"
+      - ""
+      - "<yellow>System nagradzania <gray>działa następująco:"
+      - "<yellow>TOP 1 <gray>otrzymuje <white>1 losową <gray>nagrodę"
+      - ""
+      - "<green>» Kliknij, aby wyświetlić!"
+  enderman:
+    title: "Drop z endermana"
+    name: "<light_purple>Drop z endermana"
+    icon: ENDERMAN_SPAWN_EGG
+    type: MOB
+    triggers: [ENDERMAN]
+    lore:
+      - "<gray>» Dodatkowe <white>przedmioty<gray>, które możesz zdobywać!"
+      - "<green>» Kliknij, aby wyświetlić!"
+  skalki_netheru:
+    title: "Drop z skałek netheru"
+    name: "<red>Drop z skałek netheru"
+    icon: END_CRYSTAL
+    type: BLOCK
+    triggers: [NETHERRACK, BLACKSTONE, BASALT]
+    lore:
+      - "<gray>» Dodatkowe <white>przedmioty<gray>, które możesz zdobywać!"
+      - "<green>» Kliknij, aby wyświetlić!"
+  najazd:
+    title: "Drop z najazdu"
+    name: "<red>Drop z najazdu"
+    icon: VAULT
+    type: DISPLAY
+    triggers: []
+    lore:
+      - "<gray>» Codzienny najazd na Anarchię (17:00-19:00)"
+      - "<gray>» Dołącz pod <white>/raid <gray>(500$)"
+      - ""
+      - "<gray>» Po każdej pokonanej fali skarbiec obozu"
+      - "<gray>» wyrzuca <white>6 losowych <gray>przedmiotów!"
+      - ""
+      - "<gray>» Pula łupu to najrzadsza <white>połowa <gray>dropów"
+      - "<gray>» <yellow>Eventowej Skrzynki<gray>!"
+      - ""
+      - "<green>» Kliknij, aby wyświetlić pulę!"
+  gracz:
+    title: "Drop z gracza"
+    name: "<yellow>Drop z gracza"
+    icon: PLAYER_HEAD
+    type: PLAYER
+    triggers: []
+    lore:
+      - "<gray>» Dodatkowe <white>przedmioty<gray>, które możesz zdobywać!"
+      - "<green>» Kliknij, aby wyświetlić!"
+  kamien:
+    title: "Drop z kamienia"
+    name: "<white>Drop z kamienia"
+    icon: STONE
+    type: BLOCK
+    triggers: [STONE]
+    lore:
+      - "<gray>» Dodatkowe <white>przedmioty<gray>, które możesz zdobywać!"
+      - "<green>» Kliknij, aby wyświetlić!"

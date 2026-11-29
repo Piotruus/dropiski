@@ -1,0 +1,16 @@
+name: DropPlugin
+version: '1.0.0'
+main: pl.dropplugin.DropPlugin
+api-version: '1.21'
+description: Konfigurowalny system dropu z GUI
+commands:
+  drop:
+    description: Pokazuje GUI z dropami
+    aliases: [dropy, drops]
+  dropadmin:
+    description: Panel administratora dropu
+permissions:
+  drop.use:
+    default: true
+  drop.admin:
+    default: op
